@@ -1,6 +1,6 @@
 # 🎮 Registro de Jogos — Projeto em C++
 
-Projeto desenvolvido para a disciplina de programação, utilizando C++ e manipulação de arquivos binários.  
+Projeto desenvolvido para a disciplina de programação estruturada, utilizando C++ e manipulação de arquivos binários.  
 O sistema permite cadastrar, consultar, excluir e gerar um relatório completo de jogos armazenados.
 
 ---
@@ -45,3 +45,4 @@ Gera um arquivo `jogos.txt` contendo todos os jogos cadastrados, listados de for
 **João Paulo**
 
 Projeto acadêmico desenvolvido para fins de estudo e prática de C++.
+
