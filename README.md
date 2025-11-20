@@ -42,7 +42,8 @@ O arquivo é reescrito mantendo apenas os registros válidos.
 
 Gera um arquivo `jogos.txt` contendo todos os jogos cadastrados, listados de forma organizada.
 
-**João Paulo**
+**João Paulo** :)
 
 Projeto acadêmico desenvolvido para fins de estudo e prática de C++.
+
 
